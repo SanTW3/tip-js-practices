@@ -1,0 +1,2 @@
+import TaskItem from './TaskItem.jsx';
+export default function TaskList({tasks,categories,...actions}) { return <section><h2>Задачи</h2><p>Найдено: {tasks.length}</p>{tasks.length ? <ul>{tasks.map(task=><TaskItem key={task.id} task={task} categoryName={categories.find(c=>c.id===task.categoryId)?.name} {...actions}/>)}</ul>:<p>По выбранным условиям задач нет.</p>}</section>; }
