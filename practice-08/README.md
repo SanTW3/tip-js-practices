@@ -17,7 +17,7 @@ npm run dev
 
 ## Проверки
 
-`npm test` — фактический протокол в [verification.txt](verification.txt). `npm run build` — сборка прошла. Ручные браузерные сценарии не выполнены.
+`npm test` — фактический протокол в [verification.txt](verification.txt). `npm run build` — сборка прошла. Браузерные проверки Chrome/Playwright: создание, редактирование, смена статуса, поиск и удаление — успешно.
 
 ## Реализация
 
